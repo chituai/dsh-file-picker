@@ -1,0 +1,12 @@
+{
+  "name": "dsh-file-picker",
+  "description": "Attach any file on the local machine via the native OS picker",
+  "version": "0.1.0",
+  "entry": {
+    "name": "dsh-file-picker",
+    "inject": []
+  },
+  "client": {
+    "platform": "web"
+  }
+}

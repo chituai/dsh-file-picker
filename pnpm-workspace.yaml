@@ -1,0 +1,7 @@
+packages:
+  - .
+
+# dsh-file-picker is a zero-runtime-dependency plugin: peers are provided by
+# the harness at load time, so pnpm must not auto-install them (several
+# @deepseek-ai/* peers are not on the public npm registry).
+autoInstallPeers: false
